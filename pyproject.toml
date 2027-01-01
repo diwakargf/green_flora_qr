@@ -1,0 +1,15 @@
+[project]
+name = "green_flora_qr"
+authors = [{name = "GREEN FLORA", email = "info@greenflora.in"}]
+description = "GREEN FLORA Batch QR generator"
+requires-python = ">=3.10"
+readme = "README.md"
+dynamic = ["version"]
+dependencies = ["qrcode[pil]"]
+
+[build-system]
+requires = ["flit_core >=3.4"]
+build-backend = "flit_core.buildapi"
+
+[tool.bench.frappe-dependencies]
+frappe = ">=16.0.0,<17.0.0"
